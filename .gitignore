@@ -1,0 +1,16 @@
+# Salesforce CLI e ferramentas locais
+.sf/
+.sfdx/
+.localdevserver/
+node_modules/
+
+# Sistema e editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Nunca versionar credenciais
+.env
+*.key
+*.pem
